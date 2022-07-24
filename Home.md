@@ -5,6 +5,8 @@ Deoxyribonucleic acid (DNA) is an inherited organic chemical found in eukaryotes
 
 The double helix structure was discovered by James Watson and Francis Crick. The helix is composed of two long chains of monopolymer nucleotides. These nucleotides are composed of a deoxyribose sugar and phosphate group attached to a nucleotide base.  
 ##### Deoxyribose sugar and phosphate  
-The linkage of these two molecules form the backbone of DNA. The  5-carbon deoxyribose sugar attaches 
+The linkage of these two molecules form the backbone of DNA. The  5-carbon deoxyribose sugar attaches to the phosphate group forming the 3' end and 5' end of the nucleotide respectively. The phosphate group attached to the 5' carbon of the sugar on one nucleotide forms a phosphodiester bond with the free hydroxyl on the 3' carbon of the next nucleotide.  
+##### Nucleotide bases. 
+The four bases of the DNA are Adenine(A), Guanine(G), Thymine(T) and Cytosine(C).
 
   
