@@ -12,8 +12,45 @@ The linkage of these two molecules form the backbone of DNA. The  5-carbon deoxy
 The four bases of the DNA are Adenine(A), Guanine(G), Thymine(T) and Cytosine(C). Adenine and Guanine are double-ringed purines while Cytosine and Thymine are single-ringed pyrimidines.  
 ![](https://opentextbc.ca/biology/wp-content/uploads/sites/96/2021/03/Figure_09_01_02b.jpg)  
 The bases pair with a complementary base on the other strand, that is, Adenine pairs with Thymine and Cytosine pairs with Guanine. This forms the basis of Chargaff's rule that states that there is as much of **A** as is there **T** same to **C** and **G**. Adenine and Thymine are held together by two hydrogen bonds while three hydrogen bond connect Guanine and Cytosine. The two strands are anti-parallel in nature and the diameter of the helix is always the same since a purine will always pair with a pyrimidine.  
-![](https://opentextbc.ca/biology/wp-content/uploads/sites/96/2021/03/Figure_09_01_03ab.jpg)
+![](https://opentextbc.ca/biology/wp-content/uploads/sites/96/2021/03/Figure_09_01_03ab.jpg)  
 
+### Differences between RNA and DNA  
 
+DNA | RNA
+----|----
+It consists of two strands arranged in a double helix | It is made up of one strand
+The sugar is deoxyribose meaning it has one less hydroxyl group than ribose | It has ribose as its sugar
+Its bases are Adenine, Thymine, Cytosine and Guanine | Its bases are Adenine, Uracil, Cytosine and Guanine
+**A** pairs with **T** while **C** pairs with **G** | **A** pairs with **U** while **C** pairs with **G**
+Due to its deoxyribose sugar, it is more stable | Due to its ribose sugar, it is more reactive and is unstable in alkaline conditions
+It is found in the nucleus with a small amount of DNA is found in the mitochondria | It is made in the nucleolus then moves to regions of cytoplasm depending on the type of RNA formed
+This is the blueprint of all genetic information found within an organism | RNA converts the information in DNA into formats used for the production of proteins
+DNA is generally longer | RNA has variable length but is shorter than DNA
 
-  
+### Amino acids  
+Twenty amino acids make up different proteins based on their arrangement. These are;  
+
+Amino acid | Abbreviation | Single letter abbreviation
+-- | -- | --
+Alanine | Ala | A
+Arginine | Arg | R
+Asparagine | Asn | N
+Aspartic acid | Asp | D
+Cysteine | Cys | C
+Glutamine | Gln | Q
+Glutamic acid | Glu | E
+Glycine | Gly | G
+Histidine | His | H
+Isoleucine | Ile | I
+Leucine | Leu | L
+Lysine | Lys | K
+Methionine | Met | M
+Phenylalanine | Phe | F
+Proline | Pro | P
+Serine | Ser | S
+Threonine | Thr | T
+Tryptophan | Trp | W
+Tyrosine | Tyr | Y
+Valine | Val | V
+
+### Central dogma of molecular biology  
