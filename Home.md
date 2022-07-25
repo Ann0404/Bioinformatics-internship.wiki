@@ -110,9 +110,18 @@ Deletion | A region of a chromosome is lost, resulting in the absence of all the
 Translocation | A region from one chromosome is aberrantly attached to another chromosome | Chronic myelogenous leukemia 
 
 4.  Frameshift mutations  
-These affect the open reading frame. It occurs when there is an addition or loss of nucleotides that shifts the grouping and changes the code for all downstream amino acids. InDels can result in frameshift mutations. Some cancers are caused by such mutations.  ]
+These affect the open reading frame. It occurs when there is an addition or loss of nucleotides that shifts the grouping and changes the code for all downstream amino acids. Indels can result in frameshift mutations. Some cancers are caused by such mutations.  
 
-5. 
+5. Copy number variant  
+
+This occurs when the number of copies of a region of DNA vary. They can be as a result of;  
+* Gene amplification  
+The number of tandem copies of a locus is increased and has been found to be the cause of some variations of breast cancer  
+* Expanding nucleotide repeat  
+The normal number of repeated trinucleotide sequences is expanded and is found to be among he leading causes of Huntington's disease.  
+
+
+
 
 
 
