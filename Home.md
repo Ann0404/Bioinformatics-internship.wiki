@@ -70,3 +70,6 @@ Translation is the process by which proteins are made from the mRNA. The bases a
 
 ###### Genetic code table  
 ![](https://bio.libretexts.org/@api/deki/files/1235/Figure_15_01_04.jpg?revision=1)  
+
+### Mutations  
+
