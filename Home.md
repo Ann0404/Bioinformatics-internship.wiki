@@ -100,6 +100,19 @@ Missense mutation | This results in different amino acids being encoded at a par
 Nonsense mutation | It occurs when a sequence change gives rise to a stop codon rather than a codon specifying an amino acid. | Duchenne muscular dystrophy 
 
 3. Chromosomal mutations  
+These are changes that affect the number and structure of chromosomes.  
+
+TYPES | DESCRIPTION | HUMAN DISEASE LINKED TO THE CHANGE 
+------|-------------|-----------------------------------
+Inversions | One region of a chromosome is flipped and reinserted | Opitz-Kaveggia syndrome 
+Duplication | A region of a chromosome is repeated, resulting in an increase in dosage from the genes in that region | Charcot-Marie-Tooth disease type 1  
+Deletion | A region of a chromosome is lost, resulting in the absence of all the genes in that area | Smith-Magenis syndrome  
+Translocation | A region from one chromosome is aberrantly attached to another chromosome | Chronic myelogenous leukemia 
+
+4.  Frameshift mutations  
+These affect the open reading frame. It occurs when there is an addition or loss of nucleotides that shifts the grouping and changes the code for all downstream amino acids. InDels can result in frameshift mutations. Some cancers are caused by such mutations.  ]
+
+5. 
 
 
 
