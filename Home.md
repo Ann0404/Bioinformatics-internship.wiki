@@ -99,4 +99,8 @@ Silent mutation | These occur when the change of a single DNA nucleotide within 
 Missense mutation | This results in different amino acids being encoded at a particular position in the resulting protein. Some missense mutations alter the function of the resulting protein. | Sickle cell anaemia  
 Nonsense mutation | It occurs when a sequence change gives rise to a stop codon rather than a codon specifying an amino acid. | Duchenne muscular dystrophy 
 
+3. Chromosomal mutations  
+
+
+
  
