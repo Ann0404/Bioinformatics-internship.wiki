@@ -80,4 +80,16 @@ Mutation are the changes in the genetic material of a cell of a living organism 
 Mutations can cause diseases such as cancers or genetic conditions such as cystic fibrosis.  
 
 ### Types of mutations.  
-Mutations can be classified into various classes; 
+Mutations can be classified into various classes;  
+
+1. Point mutations  
+These mutations affect a single nucleotide in the sequence and can be grouped according to the type of change that occurs.  
+
+TYPE OF MUTATION | DESCRIPTION | HUMAN DISEASES LINKED TO THE CHANGE 
+-----------------|-------------|------------------------------------  
+Deletions | A nucleotide is *'skipped'* during replication or can be excised from the sequence | Cystic fibrosis  
+Insertions | A base is added to the sequence | One form of beta thalassemia  
+Substitution | One base is incorrectly added during replication and replaces the pair in the corresponding position on the complementary strand | Sickle cell anaemia  
+
+
+ 
