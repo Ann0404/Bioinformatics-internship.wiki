@@ -91,5 +91,12 @@ Deletions | A nucleotide is *'skipped'* during replication or can be excised fro
 Insertions | A base is added to the sequence | One form of beta thalassemia  
 Substitution | One base is incorrectly added during replication and replaces the pair in the corresponding position on the complementary strand | Sickle cell anaemia  
 
+2. Mutations can also be grouped according to their effect; 
+ 
+TYPE OF MUTATION | DESCRIPTION | HUMAN DISEASES LINKED TO THE CHANGE 
+-----------------|-------------|------------------------------------ 
+Silent mutation | These occur when the change of a single DNA nucleotide within a protein-coding portion of a gene does not affect the sequence of amino acids that make up the gene's protein. | N/A 
+Missense mutation | This results in different amino acids being encoded at a particular position in the resulting protein. Some missense mutations alter the function of the resulting protein. | Sickle cell anaemia  
+Nonsense mutation | It occurs when a sequence change gives rise to a stop codon rather than a codon specifying an amino acid. | Duchenne muscular dystrophy 
 
  
