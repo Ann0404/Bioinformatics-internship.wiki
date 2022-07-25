@@ -120,6 +120,13 @@ The number of tandem copies of a locus is increased and has been found to be the
 * Expanding nucleotide repeat  
 The normal number of repeated trinucleotide sequences is expanded and is found to be among he leading causes of Huntington's disease.  
 
+6. Spontaneous mutations  
+Spontaneous mutation, also known as background mutation, can be defined as genetic changes that occur in the absence of mutagens and have no known cause. They include deamination and depurination. Depurination is wherby a purine base is lost from the nucleotide but the sugar-phosphate background remains stable. Enzyme repair may result in the addition of an incorrect base. Deamination is the the loss of an amine group from a base and  it results in the conversion of cytosine to uracil which will pair with adenine in the next round of replication.  
+
+7. Induced mutations.  
+These are induced by a factor in the environment such as chemicals and radiation.  
+
+
 
 
 
