@@ -4,7 +4,7 @@
 ### [DNA structure](  https://github.com/Ann0404/Bioinformatics-internship/wiki/DNA-structure#structure-of-dna)
 ### [Differences between DNA and RNA](https://github.com/Ann0404/Bioinformatics-internship/wiki/DNA-vs-RNA#differences-between-rna-and-dna) 
 ### [Amino acids](https://github.com/Ann0404/Bioinformatics-internship/wiki/The-Amino-acids#amino-acids)
-### [Central Dogma of molecular biology]()  
+### [Central Dogma of molecular biology](https://github.com/Ann0404/Bioinformatics-internship/wiki/The-Central-Dogma-of-molecular-biology#central-dogma-of-molecular-biology)  
 ### [Mutations](https://github.com/Ann0404/Bioinformatics-internship/wiki/What-are-mutations%3F#mutations)  
 ### Types of mutations  
 ### Open reading frames  
