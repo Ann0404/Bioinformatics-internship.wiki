@@ -2,7 +2,7 @@
 
 ### [What is DNA?](https://github.com/Ann0404/Bioinformatics-internship/wiki/DNA#what-is-dna)
 ### [DNA structure](  https://github.com/Ann0404/Bioinformatics-internship/wiki/DNA-structure#structure-of-dna)
-### Differences between DNA and RNA  
+### [Differences between DNA and RNA](https://github.com/Ann0404/Bioinformatics-internship/wiki/DNA-vs-RNA#differences-between-rna-and-dna) 
 ### Amino acids 
 ### Central Dogma of molecular biology  
 ### Mutations  
