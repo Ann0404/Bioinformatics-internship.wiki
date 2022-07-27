@@ -7,8 +7,6 @@
 
 ### Central dogma of molecular biology  
 
-![](https://www.yourgenome.org/wp-content/uploads/2022/04/dna_central_dogma_yourgenome.png)  
-
 The central dogma of molecular explains the transfer of genetic information from DNA to RNA to make a final product, protein. It comprises of three main steps; replication of the DNA, transcription of into RNA and translation into proteins.  
 
 ##### Replication of DNA  
@@ -19,6 +17,9 @@ RNA polymerase uses the non-coding strand of the DNA as a template for the forma
 
 ##### Translation  
 Translation is the process by which proteins are made from the mRNA. The bases are read in groups of three called codons which code for an amino acid, one amino acid can be coded for by different codons. In the cytoplasm, the ribosome moves along the strand in a 5' to 3' direction and the transfer RNA (tRNA) binds to the start codon which is usually methionine . tRNA adds amino acids to the growing chain until it reaches a stop codon. The amino acid then dissociates from the strand. This marks the end of the central dogma of molecular biology. Recent studies have shown, however, that the central dogma does not always apply and more studies are focusing on the non coding RNA.  
+
+![](https://www.yourgenome.org/wp-content/uploads/2022/04/dna_central_dogma_yourgenome.png)  
+
 
 ###### Genetic code table  
 ![](https://bio.libretexts.org/@api/deki/files/1235/Figure_15_01_04.jpg?revision=1)  
