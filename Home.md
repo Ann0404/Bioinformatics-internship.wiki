@@ -6,7 +6,7 @@
 ### [Amino acids](https://github.com/Ann0404/Bioinformatics-internship/wiki/The-Amino-acids#amino-acids)
 ### [Central Dogma of molecular biology](https://github.com/Ann0404/Bioinformatics-internship/wiki/The-Central-Dogma-of-molecular-biology#central-dogma-of-molecular-biology)  
 ### [Mutations](https://github.com/Ann0404/Bioinformatics-internship/wiki/What-are-mutations%3F#mutations)  
-### Types of mutations  
+### [Types of mutations](https://github.com/Ann0404/Bioinformatics-internship/wiki/Qn.-7-Types-of-mutations#types-of-mutations)  
 ### Open reading frames  
 
 
