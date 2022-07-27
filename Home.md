@@ -1,6 +1,6 @@
 # ASSIGNMENT  
 
-### What is DNA?  
+### [What is DNA?](https://github.com/Ann0404/Bioinformatics-internship/wiki/DNA#what-is-dna)
 ### DNA structure  
 ### Differences between DNA and RNA  
 ### Amino acids 
