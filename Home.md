@@ -1,7 +1,7 @@
 # ASSIGNMENT  
 
 ### [What is DNA?](https://github.com/Ann0404/Bioinformatics-internship/wiki/Qn.1-DNA#what-is-dna)
-### [DNA structure](  https://github.com/Ann0404/Bioinformatics-internship/wiki/DNA-structure#structure-of-dna)
+### [DNA structure](https://github.com/Ann0404/Bioinformatics-internship/wiki/Qn.2-DNA-structure#structure-of-dna)
 ### [Differences between DNA and RNA](https://github.com/Ann0404/Bioinformatics-internship/wiki/DNA-vs-RNA#differences-between-rna-and-dna) 
 ### [Amino acids](https://github.com/Ann0404/Bioinformatics-internship/wiki/The-Amino-acids#amino-acids)
 ### [Central Dogma of molecular biology](https://github.com/Ann0404/Bioinformatics-internship/wiki/Qn.5-The-Central-Dogma-of-molecular-biology#central-dogma-of-molecular-biology)  
