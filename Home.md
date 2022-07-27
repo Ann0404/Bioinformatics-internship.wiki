@@ -126,6 +126,8 @@ Spontaneous mutation, also known as background mutation, can be defined as genet
 7. Induced mutations.  
 These are induced by a factor in the environment such as chemicals and radiation.  
 
+### Open reading frames  
+These are regions of the DNA that do not have any stop codons.
 
 
 
